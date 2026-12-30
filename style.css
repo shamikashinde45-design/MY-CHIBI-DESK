@@ -1,0 +1,635 @@
+@import url('https://fonts.cdnfonts.com/css/ohayou-christmas');
+@import url('https://fonts.cdnfonts.com/css/tama-mini02');
+@import url('https://fonts.cdnfonts.com/css/rhum-bananepersonaluseonly');
+@keyframes spinTable {
+    from { transform: rotate(0deg); }
+    to { transform : rotate(360deg);}
+}
+
+ body{
+    background-image:url("shop.png");
+    background-size:100% 100%;
+    background-position:center;
+    background-repeat:no-repeat; 
+    margin:0;
+    display:flex;
+    justify-content:center;
+    min-height:100vh;
+
+}
+
+.title{
+    color:rgb(255, 186, 101);
+   font-family: 'Ohayou Christmas', sans-serif;
+   font-size:150px;
+   margin-top:20%;                                               
+}
+
+#game-start{
+    text-decoration:none;
+    font-size:30px;
+    margin-top: 10%;
+    margin-left:40%;
+    color:antiquewhite;
+   font-family: 'Rhum Banane_PersonalUseOnly', sans-serif;
+                                                
+}
+
+.aniwalk{
+    position:absolute;
+    bottom:6%;
+    left:-80px;
+    width:55px;
+    height:55px;
+    z-index:5;
+    pointer-events:none;
+    image-rendering:pixelated;
+    animation:walkacross 14s linear infinite;
+}
+
+@keyframes walkacross{
+    0% {left:-80px;}
+    100%{left:105%;}
+}
+
+.game {
+    background-image:url("assets/babydesign.png");
+    background-size:contain;
+    background-position:center;
+    background-repeat:no-repeat;
+    margin:0;
+    
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+    background-color:antiquewhite;
+
+}
+
+
+#homeb{
+    position:absolute;
+    top:20px;
+    left:50%;
+    
+    font-family: 'tama mini02', sans-serif;
+                                        
+    padding:8px 20px;
+    background:rgb(255, 186, 101);
+    border:3px solid rgb(255, 241, 136);
+    border-radius:14px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:sans-serif;
+    font-weight:bold;
+    text-decoration:none;
+    color:beige;
+    z-index:99999999999;
+    
+}
+
+
+
+.intro-vide {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(45, 28, 16, 0.78);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 70px;
+    box-sizing: border-box;
+    z-index: 9999999;
+}
+
+.intro-start {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 19px;
+}
+
+.michisa-img {
+    width: 159px;
+    height: auto;
+    object-fit: contain;
+}
+
+.intro-dialogue {
+    position: relative;
+    width: 390px;
+    top:-10px;
+    min-height: 245px;
+    background: #fff6e5;
+    border-radius: 18px;
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    font-family: monospace;
+    box-sizing: border-box;
+}
+
+.th-content {
+    position: relative;
+    width: 340px;
+    height: 135px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 26px 16px 46px;
+    box-sizing: border-box;
+}
+
+.mi-thoughts {
+    position: absolute;
+    top: -12px;
+    left: -26%;
+    width: 490px;
+    height: 170px;
+    object-fit: fill;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.th-content p {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #2b1a0e;
+    text-align: left;
+}
+
+#open-cafe-button {
+    position: relative;
+    z-index: 5;
+    padding: 6px 32px;
+    background: #dcdcdc;
+    border: 2px solid #5a5a5a;
+    border-radius: 4px;
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#open-cafe-button:hover{
+    background-color:#ffce80;
+     transform:scale(1.04);
+}
+
+#players-name {
+    position: relative;
+    z-index: 5;
+    width: 240px;
+    padding: 6px 10px;
+    background: #ffffff;
+    border: 2px solid #9e9e9e;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 14px;
+    text-align: center;
+    outline: none;
+    
+}
+
+
+
+.board-image{
+    width:20px;
+    height:40px;
+}
+.cafe-signboard{
+    position:absolute;
+    top:110px;
+    left:-19px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:80;
+    pointer-events:none;
+
+}
+
+.sign-name{
+    position:absolute;
+    top:250px;
+    left:93px;
+    writing-mode:vertical-rl;
+    text-orientation:upright;
+    color: #ffff;
+    font-family:'Ohayou christmas',sans-serif;
+    font-size:16px;
+    text-shadow:1px 1px 2px #000;
+    z-index:120;
+
+}
+.coin-b{
+    position:absolute;
+    top:20px;
+    right:30px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    background: #fffaa1;
+    border:3px solid #4e3737;
+    border-radius:14px;
+    padding: 5px 8px;
+    z-index:200;
+
+}
+
+.coin-icon{
+    width:30px;
+    height:30px;
+    display:block;
+}
+
+#coin-count{
+    background: #f3dfc1;
+    border:2px solid #4e3737;
+    border-radius:8px;
+    padding:2px 12px;
+    min-width:32px;
+    text-align:center;
+    font-family:sans-serif;
+    font-size:20px;
+    font-weight:bold;
+    color:#4e3737;
+
+}
+
+.clock-holder{
+    position:absolute;
+    top:45px;
+    left:44%;
+    width:180px;
+    height:180px;
+    z-index:60;
+    pointer-events:none;
+}
+
+.clock-face{
+    width:180px;
+    height:180px;
+    top:20px;
+    object-fit:contain;
+    display:block;
+    
+
+}
+.hand{
+    position:absolute;
+    bottom:50%;
+    left:45%;
+    transform-origin:bottom center;
+    border-radius:4px;
+    pointer-events:none;
+}
+
+.hour-hand{
+    width:4px;
+    height:22px;
+    margin-left:-2px;
+    background-color:#4a2c11;
+
+}
+
+.miniute-hand{
+    width:3px;
+    height:32px;
+    margin-left:-1.5px;
+    background-color:#cd7f7c;
+
+}
+
+.clock-center-dot{
+    position:absolute;
+    top:47%;
+    left:46%;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background-color:#4a2c11;
+    transform : translate(-50%, -50%)
+}
+
+
+
+
+.table {
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    position:absolute;
+    bottom:0;
+    margin:auto;
+    width:1200px;
+    height:450px;
+}
+
+
+
+
+.rotating-p {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    left: 53.5%;      
+    margin-left:-250px; 
+    top:auto;         
+    bottom: -360px;   
+    border-radius: 50%;
+    z-index:15;
+    animation: spinTable 24s linear infinite;
+    
+}
+
+
+
+.plate-s{
+    position:absolute;
+    top:50%;
+    left:40%;
+    width: 50px;
+    height:50px;
+    cursor:pointer;
+
+    offset-path:circle(350px at center);
+    offset-rotate:0deg;
+
+}
+
+.mochiplate, .strawchiplate {
+    display: none;
+    width: 55px;
+    z-index: 14;
+    pointer-events: none;
+}
+
+.plate-s img {
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate( -50%, -50%);
+}
+
+
+
+.plate1{offset-distance:0%;}
+.plate2{offset-distance:12.5%;}
+.plate3{offset-distance:25%;}
+.plate4{offset-distance:37.5%;}
+.plate5{offset-distance:50%;}
+.plate6{offset-distance:62.5%;}
+.plate7{offset-distance:75%;}
+.plate8{offset-distance:87.5%;}
+
+.table-cut{
+    position:absolute;
+    bottom:0;
+    left:22%;
+    margin:auto;
+    width:60%;
+    height:auto;
+    height:calc(auto + 6px);
+    bottom:-2.8%;
+    object-fit:contain;
+    z-index:20;
+    pointer-events:none;
+}
+
+.mochi-setup,.strawchi-setup,.choco-set{
+    z-index:100;
+    pointer-events:none;
+}
+.mochi-setup {
+    position: absolute;
+    top:82%;
+    left:53%;
+    
+    transform: translateX(-50%);
+    width: 180px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    pointer-events: none;
+}
+
+.mochi-board {
+    width: 180px;
+    display: block;
+    z-index: 1;
+}
+
+
+.mochi {
+    position: absolute;
+    width: 52px;
+    cursor: grab;
+    z-index: 25;
+    pointer-events: auto;
+}
+
+
+.strawchi-set{
+    position: absolute;
+    top:82%;
+    left: 45%;
+    transform: translateX(-50%);
+    width: 95px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index:9999;
+    pointer-events: none;
+}
+
+/* Chocolate Tray (Bottom-Left inside table) */
+.choco-set {
+    position: absolute;
+    top:90%;
+    left: 44%;
+    transform: translateX(-50%);
+    width: 95px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index:9999;
+    pointer-events: none;
+}
+
+
+
+.empty-tray1, .empty-tray2 {
+    width: 95px;
+    display: block;
+    z-index: 1;
+}
+
+.choclate, .smochi {
+    position: absolute;
+    width: 36px;
+    cursor: grab;
+    z-index: 20;
+    pointer-events: auto;
+}
+
+.drink-set{
+    position:absolute;
+    top:83%;
+    left:60%;
+    transform:translateX(-50);
+    width:95px;
+     height: 60px;
+     display:flex;
+     justify-content:center;
+     align-items:center;
+     z-index:9999;
+     pointer-events:none;
+}
+
+.drinkchi{
+    position:absolute;
+    width:75px;
+    cursor:grab;
+    z-index:20;
+    pointer-events:auto;
+
+}
+
+.drinkplate{
+    display:none;
+    position:absolute;
+    width:48px;
+    transform:translate(-50%,-60%);
+    z-index:15;
+    pointer-events:none;
+}
+
+
+
+
+
+
+
+
+.customer{
+    display:none;
+    position:absolute;
+    top:38%;
+    left:41%;
+    width:130px;
+    height: 140px;
+    z-index:10;
+    
+}
+.customer.walking-in{
+    animation: walkLeftIn 3.5s linear forwards;
+}
+@keyframes walkLeftIn{
+    from{ left: -250px;}
+    to {left: 40%;}
+}
+
+
+.customer-sprite{
+    width:240px;
+    height:260px;
+    background-image:url("assets/pichi.png");
+    background-size: 200% 100%;
+    background-repeat:no-repeat;
+    animation: spritestep 0.65s steps(1,end) infinite;
+    
+}
+
+@keyframes spritestep{
+    0%{
+        background-position: 0% 0%;
+        transform:translateY(0px);
+    }
+    50%{
+        background-position: 100% 0%;
+         transform:translateY(-4px);
+        }
+}
+ 
+
+.f-bubble{
+    display:none;
+    z-index:25;
+    position:absolute;
+    top:-45px;
+    left:110px;
+    width:95px;
+}
+
+.customer.seated .customer-sprite{
+    animation:none;
+    background-position:0% 0%;
+    transform:translateY(0px);
+    clip-path : inset(0 0 32% 0);
+}
+
+.customer.seated .f-bubble{
+    display:block;
+}
+
+.customer.walking-out{
+    animation : walkOutRight 3s linear forwards;
+}
+
+@keyframes walkOutRight {
+   from {
+    left:40%;
+    top:38%;
+   }
+   to{
+    left:110%;
+    top:38%;
+   }
+}
+
+.customer.pichi-sits{
+    animation:none; /*prevents walkleftin from replaying*/
+    left:78%;
+    top: 17%;
+    z-index:20;
+    width:100px;
+    height:165px;
+
+}
+
+.customer.pichi-sits .customer-sprite{
+    animation:none;
+    background-image:url("assets/pichi-sits.png");
+    background-size:contain;
+    background-position:center;
+    background-repeat:no-repeat;
+    transform:translateY(0px);
+     left:77%;
+    top: 15%;
+    z-index:20;
+    width:165px;
+    height:165px
+}
+
+#chochi,#strawchi,.plate-s{
+    will-change : transform; 
+    user-select :none ;
+}
+

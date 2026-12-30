@@ -1,6 +1,10 @@
 # MY-CHIBI-DESK
 Its a cozy japanese themed Web game- built from html,css and vanilla java script on VS code for Taiyaki program. credits to@florassence for background image of index html. 
 
+
+🎮 **Play Live Demo:** [Play My Chibi Desk on GitHub Pages](https://github.io)
+- 🎨 **Original Art & Sprites (Figma):** [View the Figma Design Workspace](https://www.figma.com/design/E9bPZPjm2DzDflrh9YnwLf/game2) *(raw workspace with sprite sheets, background layers, and UI drafts)*
+📖 **Development Log:** [Read the full 45-hour Devlog & Bug Fixes](DEVLOG.md)
 # MY chibi desk
 a cpzy, japanese cafe browser game where you choose a cafe like mochi cafe and servecute animals witha plot twist for night.
 (advanced version vision)

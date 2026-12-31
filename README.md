@@ -1,7 +1,7 @@
 # MY-CHIBI-DESK
 Its a cozy japanese themed Web game which is still in progress but this is the current 1.0version - built from html,css and vanilla java script on VS code for Taiyaki program. credits to@florassence for background image of index html. 
 
-Play Live Demo here: [Play My Chibi Desk on GitHub Pages](https://github.io)
+Play Live Demo here: [Play My Chibi Desk on GitHub Pages]( https://shamikashinde45-design.github.io/MY-CHIBI-DESK/)
 Figma design outlook here : [View the Figma Design Workspace](https://www.figma.com/design/E9bPZPjm2DzDflrh9YnwLf/game2) *(raw workspace with sprite sheets, background layers, and UI drafts)*
 📖 My devlogs |CODING LOGIC&MECHANSIM explained |DEVLOGS OF EACH DAY|BUGS ENCOUNTERED : [Read the full 45-hour Devlog & Bug Fixes](DEVLOG.md)
 

@@ -11,7 +11,7 @@ chibi-town is a city of cute creatures, and several cafes.lately there have been
 player recives 10 chibi coins for serving one customer.
 
 
-#FEATURES
+# FEATURES
 **Day - to  -Night cycle** 
 
 

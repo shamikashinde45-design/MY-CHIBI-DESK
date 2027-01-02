@@ -4,10 +4,11 @@ A cozy winding down mystery solving game revolving around serving and making cut
 # DESCIRPTION-
 MY CHIBI DESK is a perfect web game with the retro styled pixelated characthers to serve and make mochi . Its a cafe experince with cute creature while figuring out a mystery behind what is attracting all the supernatrual japanes folklore spirits to the mochi cafe ..the journey of solving the mystery while serving and making mochi for customers , with an reward of 400 chibi coins to unlock the accses to be the entitled owner of the cafe is what makes it unique.
 
-**STORYLINE**
-chibi-town is a city of cute creatures, and several cafes.lately there have been significant paranormal encounters specifically for a cafe known as "MOCHI CAFE" - The cafe is monitored currently by the grandaugther of the owner ,who is "Michi-sa"-the one who guides the players .
+**STORYLINE-**
+*chibi-town is a city of cute creatures, and several cafes.
+lately there have been significant paranormal encounters specifically for a cafe known as "MOCHI CAFE" - The cafe is monitored currently by the grandaugther of the owner ,who is "Michi-sa"-the one who guides the players .*
 
-*Game Main GOAl* - by peicing together the nightime conversationss of the cute customers, and survving by serving the ghost customers before timelimits allow player to from their hypothesis about the mystery case enabling them a award of 400 chibi coins- which unlocks (the end goal )them to own the cafe . 
+**Game Main GOAl**- by peicing together the nightime conversationss of the cute customers, and survving by serving the ghost customers before timelimits allow player to from their hypothesis about the mystery case enabling them a award of 400 chibi coins- which unlocks (the end goal )them to own the cafe . 
 player recives 10 chibi coins for serving one customer.
 
 
